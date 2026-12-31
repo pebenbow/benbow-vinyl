@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5190",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "Art Garfunkel",
+      "title": "Angel Clare",
+      "format": "LP",
+      "year": "1973",
+      "label": "Columbia",
+      "catalog_number": "KC 31474",
+      "confidence": "High",
+      "notes": "Identified by owner. Debut solo album; includes 'All I Know'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "Art Garfunkel",
+      "title": "Scissors Cut",
+      "format": "LP",
+      "year": "1981",
+      "label": "Columbia",
+      "catalog_number": "FC 37392",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "De Dannan",
+      "title": "Anthem",
+      "format": "LP",
+      "year": "1985",
+      "label": "",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Irish traditional band. Year from memory; label not visible (Dara in Ireland, Shanachie in the US)"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "De Dannan",
+      "title": "The Best of De Dannan",
+      "format": "LP",
+      "year": "1981",
+      "label": "Shanachie",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Compilation. Label and year from memory"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "Seumas MacNeill",
+      "title": "Highland Bagpipes",
+      "format": "LP",
+      "year": "",
+      "label": "Tradition",
+      "catalog_number": "2069",
+      "confidence": "Medium",
+      "notes": "'Electronically re-recorded to simulate stereo'. Catalog # partly legible; 1960s"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "The Pipes and Drums and Regimental Band of the Black Watch",
+      "title": "Highland Pageantry",
+      "format": "LP",
+      "year": "",
+      "label": "RCA Victor",
+      "catalog_number": "LPM-1625",
+      "confidence": "Medium",
+      "notes": "Mono, 1950s-60s. Catalog # partly legible. Handwritten name on front cover (affects value)"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Max Steiner",
+      "title": "Gone with the Wind: The Authentic Original Score Recording",
+      "format": "LP",
+      "year": "",
+      "label": "Warner Bros.",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Film score; cover says 'The only official Centennial full range recording', which suggests the 1961 Civil War centennial issue. Handwritten name on front cover (affects value)"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Original Broadway Cast",
+      "title": "Camelot",
+      "format": "LP",
+      "year": "1960",
+      "label": "Columbia",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "Richard Burton, Julie Andrews, Robert Goulet. Mono KOL 5620 / stereo KOS 2031: check which you have. Handwritten name on front cover (affects value)"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "Judy Collins",
+      "title": "Judith",
+      "format": "LP",
+      "year": "1975",
+      "label": "Elektra",
+      "catalog_number": "7E-1032",
+      "confidence": "High",
+      "notes": "Includes 'Send in the Clowns'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "Judy Collins",
+      "title": "Colors of the Day: The Best of Judy Collins",
+      "format": "LP",
+      "year": "1972",
+      "label": "Elektra",
+      "catalog_number": "EKS-75030",
+      "confidence": "High",
+      "notes": "SECOND COPY: also in IMG_5183 (row 1, col 2). Compilation. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Blood, Sweat & Tears",
+      "title": "Blood, Sweat & Tears 3",
+      "format": "LP",
+      "year": "1970",
+      "label": "Columbia",
+      "catalog_number": "KC 30090",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Blood, Sweat & Tears",
+      "title": "Child Is Father to the Man",
+      "format": "LP",
+      "year": "1968",
+      "label": "Columbia",
+      "catalog_number": "CS 9619",
+      "confidence": "High",
+      "notes": "Debut album, with Al Kooper. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Blood, Sweat & Tears",
+      "title": "B, S & T; 4",
+      "format": "LP",
+      "year": "1971",
+      "label": "Columbia",
+      "catalog_number": "KC 30590",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Blood, Sweat & Tears",
+      "title": "Blood, Sweat & Tears",
+      "format": "LP",
+      "year": "1968",
+      "label": "Columbia",
+      "catalog_number": "CS 9720",
+      "confidence": "High",
+      "notes": "Second album; won the Grammy for Album of the Year. Includes 'Spinning Wheel'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "Dan Fogelberg",
+      "title": "The Innocent Age",
+      "format": "2-LP set",
+      "year": "1981",
+      "label": "Full Moon / Epic",
+      "catalog_number": "KE2 37393",
+      "confidence": "High",
+      "notes": "Includes 'Leader of the Band' and 'Same Old Lang Syne'. Catalog # from memory; check the label"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5189",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "John Denver",
+      "title": "Aerie",
+      "format": "LP",
+      "year": "1971",
+      "label": "RCA Victor",
+      "catalog_number": "LSP-4607",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "John Denver",
+      "title": "Poems, Prayers & Promises",
+      "format": "LP",
+      "year": "1971",
+      "label": "RCA Victor",
+      "catalog_number": "LSP-4499",
+      "confidence": "High",
+      "notes": "Includes 'Take Me Home, Country Roads'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "John Denver",
+      "title": "Farewell Andromeda",
+      "format": "LP",
+      "year": "1973",
+      "label": "RCA",
+      "catalog_number": "APL1-0101",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "John Denver",
+      "title": "Windsong",
+      "format": "LP",
+      "year": "1975",
+      "label": "RCA",
+      "catalog_number": "APL1-1183",
+      "confidence": "High",
+      "notes": "Title in script on cover; track list matches (includes 'Calypso'). Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "John Denver",
+      "title": "Some Days Are Diamonds",
+      "format": "LP",
+      "year": "1981",
+      "label": "RCA",
+      "catalog_number": "AFL1-4055",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "John Denver",
+      "title": "Spirit",
+      "format": "LP",
+      "year": "1976",
+      "label": "RCA",
+      "catalog_number": "APL1-1694",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "John Denver",
+      "title": "I Want to Live",
+      "format": "LP",
+      "year": "1977",
+      "label": "RCA",
+      "catalog_number": "AFL1-2521",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "John Denver",
+      "title": "Rocky Mountain High",
+      "format": "LP",
+      "year": "1972",
+      "label": "RCA Victor",
+      "catalog_number": "LSP-4731",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "John Denver",
+      "title": "Back Home Again",
+      "format": "LP",
+      "year": "1974",
+      "label": "RCA",
+      "catalog_number": "CPL1-0548",
+      "confidence": "High",
+      "notes": "Includes 'Annie's Song'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "John Denver",
+      "title": "An Evening with John Denver",
+      "format": "2-LP set",
+      "year": "1975",
+      "label": "RCA",
+      "catalog_number": "CPL2-0764",
+      "confidence": "High",
+      "notes": "Live. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Arlo Guthrie",
+      "title": "Washington County",
+      "format": "LP",
+      "year": "1970",
+      "label": "Reprise",
+      "catalog_number": "RS 6411",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Trapezoid",
+      "title": "Trapezoid",
+      "format": "LP",
+      "year": "1975",
+      "label": "Traditional Records",
+      "catalog_number": "TR-001",
+      "confidence": "Medium",
+      "notes": "Hammered dulcimer group; debut album. 'Traditional Records TR-001 Stereo' printed on cover. Year from memory"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Emmylou Harris",
+      "title": "Cimarron",
+      "format": "LP",
+      "year": "1981",
+      "label": "Warner Bros.",
+      "catalog_number": "BSK 3603",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Emmylou Harris",
+      "title": "Profile: Best of Emmylou Harris",
+      "format": "LP",
+      "year": "1978",
+      "label": "Warner Bros.",
+      "catalog_number": "BSK 3258",
+      "confidence": "High",
+      "notes": "Compilation. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "Christopher Cross",
+      "title": "Christopher Cross",
+      "format": "LP",
+      "year": "1979",
+      "label": "Warner Bros.",
+      "catalog_number": "BSK 3383",
+      "confidence": "High",
+      "notes": "Debut album; won 5 Grammys including Album of the Year. Catalog # from memory; check the label"
+    }
+  ]
+}

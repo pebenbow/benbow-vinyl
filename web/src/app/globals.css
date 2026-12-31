@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* The theme lives on <html data-theme>, set before first paint by the inline script in layout.tsx
+   (saved choice, else the device setting). Tailwind's dark: variant follows the same attribute. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  color-scheme: light;
+  --background: #f6f2ea;
+  --foreground: #1f1b16;
+  --muted: #6f665b;
+  --accent: #a33a1f;
+  --card: #ffffff;
+  --border: #e2d9cb;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #121110;
+  --foreground: #ece6dc;
+  --muted: #a09789;
+  --accent: #f08a4b;
+  --card: #1c1a18;
+  --border: #34302b;
+}
+
+/* Without JavaScript the attribute is never set, so fall back to the device setting. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --background: #121110;
+    --foreground: #ece6dc;
+    --muted: #a09789;
+    --accent: #f08a4b;
+    --card: #1c1a18;
+    --border: #34302b;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --font-sans: var(--font-geist);
+  --font-display: var(--font-display-face);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}

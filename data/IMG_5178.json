@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5178",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "Carole King",
+      "title": "Rhymes & Reasons",
+      "format": "LP",
+      "year": "1972",
+      "label": "Ode",
+      "catalog_number": "SP 77016",
+      "confidence": "High",
+      "notes": ""
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "Carole King",
+      "title": "Writer",
+      "format": "LP",
+      "year": "1970",
+      "label": "Ode",
+      "catalog_number": "SP 77006",
+      "confidence": "High",
+      "notes": "Debut solo album; this cover has the Ode '70' logo"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "Carole King",
+      "title": "Music",
+      "format": "LP",
+      "year": "1971",
+      "label": "Ode",
+      "catalog_number": "SP 77013",
+      "confidence": "High",
+      "notes": ""
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "Nitty Gritty Dirt Band",
+      "title": "Uncle Charlie & His Dog Teddy",
+      "format": "LP",
+      "year": "1970",
+      "label": "Liberty",
+      "catalog_number": "LST-7642",
+      "confidence": "High",
+      "notes": "Includes 'Mr. Bojangles'; catalog # visible on cover"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "Nitty Gritty Dirt Band",
+      "title": "All the Good Times",
+      "format": "LP",
+      "year": "1972",
+      "label": "United Artists",
+      "catalog_number": "UAS-5553",
+      "confidence": "Medium",
+      "notes": "Catalog # from memory"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "Goose Creek Symphony",
+      "title": "Welcome to Goose Creek",
+      "format": "LP",
+      "year": "1971",
+      "label": "Capitol",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Year inferred; catalog # not legible"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Goose Creek Symphony",
+      "title": "Goose Creek Symphony",
+      "format": "LP",
+      "year": "1970",
+      "label": "Capitol",
+      "catalog_number": "ST-445",
+      "confidence": "High",
+      "notes": "Debut album; catalog # visible on cover"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Poco",
+      "title": "Poco",
+      "format": "LP",
+      "year": "1970",
+      "label": "Epic",
+      "catalog_number": "BN 26522",
+      "confidence": "High",
+      "notes": "Second album"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "Iron Butterfly",
+      "title": "Ball",
+      "format": "LP",
+      "year": "1969",
+      "label": "Atco",
+      "catalog_number": "SD 33-280",
+      "confidence": "High",
+      "notes": "Catalog # visible on cover"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "Various Artists",
+      "title": "Folk Song and Minstrelsy",
+      "format": "Box set",
+      "year": "1962",
+      "label": "The Classics Record Library",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Multi-LP box set (Vanguard recordings, Book-of-the-Month Club); companion to 'American Folk Singers and Balladeers' in IMG_5177"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Melanie",
+      "title": "Stoneground Words",
+      "format": "LP",
+      "year": "1972",
+      "label": "Neighborhood",
+      "catalog_number": "NRS 47005",
+      "confidence": "High",
+      "notes": "Gatefold-style cover"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Original Soundtrack",
+      "title": "Two of a Kind",
+      "format": "LP",
+      "year": "1983",
+      "label": "MCA",
+      "catalog_number": "MCA-6127",
+      "confidence": "Medium",
+      "notes": "Credits: John Travolta / Olivia Newton-John. Catalog # from memory"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Carpenters",
+      "title": "A Song for You",
+      "format": "LP",
+      "year": "1972",
+      "label": "A&M",
+      "catalog_number": "SP 3511",
+      "confidence": "High",
+      "notes": ""
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Buffalo Springfield",
+      "title": "Retrospective: The Best of Buffalo Springfield",
+      "format": "LP",
+      "year": "1969",
+      "label": "Atco",
+      "catalog_number": "SD 33-283",
+      "confidence": "High",
+      "notes": "Compilation"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "Carpenters",
+      "title": "Ticket to Ride",
+      "format": "LP",
+      "year": "1969",
+      "label": "A&M",
+      "catalog_number": "SP 4205",
+      "confidence": "High",
+      "notes": "Debut album, first issued as 'Offering' (1969) and retitled 'Ticket to Ride'; this cover is the retitled issue (c. 1970-71). Catalog # visible on cover"
+    }
+  ]
+}

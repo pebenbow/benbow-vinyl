@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5182",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "Barbra Streisand",
+      "title": "ButterFly",
+      "format": "LP",
+      "year": "1974",
+      "label": "Columbia",
+      "catalog_number": "PC 33005",
+      "confidence": "High",
+      "notes": "Identified by owner. Produced by Jon Peters. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "Barbra Streisand",
+      "title": "The Third Album",
+      "format": "LP",
+      "year": "1964",
+      "label": "Columbia",
+      "catalog_number": "CS 8954",
+      "confidence": "High",
+      "notes": "Stereo (mono is CL 2154). Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "Barbra Streisand",
+      "title": "A Happening in Central Park",
+      "format": "LP",
+      "year": "1968",
+      "label": "Columbia",
+      "catalog_number": "CS 9710",
+      "confidence": "High",
+      "notes": "Live recording. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "Barbra Streisand",
+      "title": "What About Today?",
+      "format": "LP",
+      "year": "1969",
+      "label": "Columbia",
+      "catalog_number": "CS 9816",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "Barbra Streisand",
+      "title": "The Way We Were",
+      "format": "LP",
+      "year": "1974",
+      "label": "Columbia",
+      "catalog_number": "PC 32801",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "Barbra Streisand",
+      "title": "Simply Streisand",
+      "format": "LP",
+      "year": "1967",
+      "label": "Columbia",
+      "catalog_number": "CS 9482",
+      "confidence": "High",
+      "notes": "Handwritten name on front cover (affects value). Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Barbra Streisand",
+      "title": "Stoney End",
+      "format": "LP",
+      "year": "1971",
+      "label": "Columbia",
+      "catalog_number": "KC 30378",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Barbra Streisand",
+      "title": "The Second Barbra Streisand Album",
+      "format": "LP",
+      "year": "1963",
+      "label": "Columbia",
+      "catalog_number": "CS 8854",
+      "confidence": "High",
+      "notes": "Stereo '360 Sound' (mono is CL 2054). Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "Barbra Streisand",
+      "title": "Yentl (Original Motion Picture Soundtrack)",
+      "format": "LP",
+      "year": "1983",
+      "label": "Columbia",
+      "catalog_number": "JS 39152",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "Barbra Streisand",
+      "title": "Barbra Streisand's Greatest Hits Volume 2",
+      "format": "LP",
+      "year": "1978",
+      "label": "Columbia",
+      "catalog_number": "FC 35679",
+      "confidence": "High",
+      "notes": "Compilation. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Barbra Streisand",
+      "title": "Barbra Joan Streisand",
+      "format": "LP",
+      "year": "1971",
+      "label": "Columbia",
+      "catalog_number": "KC 30792",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Barbra Streisand",
+      "title": "Color Me Barbra",
+      "format": "LP",
+      "year": "1966",
+      "label": "Columbia",
+      "catalog_number": "CS 9278",
+      "confidence": "High",
+      "notes": "TV special soundtrack. Handwritten name on front cover (affects value). Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Barbra Streisand",
+      "title": "People",
+      "format": "LP",
+      "year": "1964",
+      "label": "Columbia",
+      "catalog_number": "CS 9015",
+      "confidence": "High",
+      "notes": "Handwritten name on front cover (affects value). Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Barbra Streisand",
+      "title": "My Name Is Barbra, Two...",
+      "format": "LP",
+      "year": "1965",
+      "label": "Columbia",
+      "catalog_number": "CS 9209",
+      "confidence": "High",
+      "notes": "Cover title partly hidden in photo. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "Barbra Streisand",
+      "title": "Live Concert at the Forum",
+      "format": "LP",
+      "year": "1972",
+      "label": "Columbia",
+      "catalog_number": "KC 31760",
+      "confidence": "High",
+      "notes": "Live recording. Catalog # from memory; check the label"
+    }
+  ]
+}

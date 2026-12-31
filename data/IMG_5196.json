@@ -1,0 +1,76 @@
+{
+  "photo": "IMG_5196",
+  "grid": "3 columns; rows of 3, 2",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "Jean-François Paillard, Pierre Pierlot, Kurt Redel, Marie-Claire Alain, Karl Ristenpart, Zuzana Růžičková",
+      "composer": "Various Composers",
+      "title": "Go for Baroque! Greatest Hits of the 1700s",
+      "format": "LP",
+      "year": "",
+      "label": "RCA Victrola",
+      "catalog_number": "VICS-1687",
+      "confidence": "High",
+      "notes": "Stereo compilation: Albinoni and Marcello Adagios, Handel's Largo, Pachelbel's Canon, Bach's Air. Catalog # visible on cover"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "Philharmonia Virtuosi of New York; Richard Kapp",
+      "composer": "Various Composers",
+      "title": "Greatest Hits of 1720",
+      "format": "LP",
+      "year": "1977",
+      "label": "Columbia Masterworks",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Pachelbel Canon, Mouret Rondeau (Masterpiece Theatre theme), Albinoni Adagio, Bach, Handel, Campra, Corelli. Year from memory"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "Mormon Tabernacle Choir, Philadelphia Orchestra (Ormandy), New York Philharmonic (Bernstein), Cleveland Orchestra (Szell)",
+      "composer": "Richard Wagner",
+      "title": "Wagner: Greatest Hits",
+      "format": "LP",
+      "year": "",
+      "label": "CBS / Columbia",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Compilation: Ride of the Valkyries, Bridal Chorus, Liebestod, Tannhäuser, Meistersinger Prelude, Pilgrims' Chorus. Number 8 in a 'Greatest Hits' series. 1980s; catalog # not visible"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "Berlin Philharmonic Orchestra; Rafael Kubelík",
+      "composer": "Richard Wagner",
+      "title": "Richard Wagner: Siegfried Idyll / Preludes from Lohengrin, Die Meistersinger, Tristan und Isolde",
+      "format": "LP",
+      "year": "",
+      "label": "Deutsche Grammophon",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Mono, 'Hi-Fi' tulip-border cover (LPM 19xxx, partly legible). Late 1950s-early 60s"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Isaac Stern; Jerusalem Music Center Chamber Orchestra",
+      "composer": "Antonio Vivaldi",
+      "title": "The Four Seasons",
+      "format": "LP",
+      "year": "",
+      "label": "Columbia Masterworks",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Isaac Stern plays and conducts. Cover art with a printed artist's signature. Catalog # partly legible; year not determined"
+    }
+  ]
+}

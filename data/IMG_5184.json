@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5184",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "Lou Rawls",
+      "title": "Lou Rawls Live!",
+      "format": "LP",
+      "year": "1966",
+      "label": "Capitol",
+      "catalog_number": "ST 2459",
+      "confidence": "High",
+      "notes": "Recorded live; 'New Improved Full Dimensional Stereo' banner. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "Lou Rawls",
+      "title": "Soulin'",
+      "format": "LP",
+      "year": "1966",
+      "label": "Capitol",
+      "catalog_number": "ST 2566",
+      "confidence": "High",
+      "notes": "'Full Dimensional Stereo' banner. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "KC and the Sunshine Band",
+      "title": "Part 3",
+      "format": "LP",
+      "year": "1976",
+      "label": "T.K.",
+      "catalog_number": "XL-605",
+      "confidence": "High",
+      "notes": "Rainbow cover; includes 'I'm Your Boogie Man' and 'Shake Your Booty'. Title not printed on front. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "Michael Manring",
+      "title": "Unusual Weather",
+      "format": "LP",
+      "year": "1986",
+      "label": "Windham Hill",
+      "catalog_number": "WH-1053",
+      "confidence": "Medium",
+      "notes": "Debut album, fretless bass. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "Billy Oskay & Mícheál Ó Domhnaill",
+      "title": "Nightnoise",
+      "format": "LP",
+      "year": "1984",
+      "label": "Windham Hill",
+      "catalog_number": "WH-1031",
+      "confidence": "Medium",
+      "notes": "Debut of the group Nightnoise. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "Michael Jones",
+      "title": "Sunscapes",
+      "format": "LP",
+      "year": "1985",
+      "label": "Narada",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Piano solos; companion to 'Seascapes' (IMG_5183). Year from memory"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Dolly Parton",
+      "title": "Here You Come Again",
+      "format": "LP",
+      "year": "1977",
+      "label": "RCA Victor",
+      "catalog_number": "AFL1-2544",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Various Artists",
+      "title": "A Winter's Solstice",
+      "format": "LP",
+      "year": "1985",
+      "label": "Windham Hill",
+      "catalog_number": "WH-1045",
+      "confidence": "High",
+      "notes": "Credits: Windham Hill Artists. Holiday compilation. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "Liz Story",
+      "title": "Solid Colors",
+      "format": "LP",
+      "year": "1982",
+      "label": "Windham Hill",
+      "catalog_number": "WH-1023",
+      "confidence": "High",
+      "notes": "Piano solos; debut album. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "Leo Kottke",
+      "title": "Ice Water",
+      "format": "LP",
+      "year": "1974",
+      "label": "Capitol",
+      "catalog_number": "ST-11262",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Nightnoise",
+      "title": "Something of Time",
+      "format": "LP",
+      "year": "1987",
+      "label": "Windham Hill",
+      "catalog_number": "WH-1059",
+      "confidence": "Medium",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Andrew White",
+      "title": "Conversations",
+      "format": "LP",
+      "year": "",
+      "label": "Sona Gaia",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Label read from bottom of cover (Sona Gaia, a Narada sister label). 1980s; year not determined"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "David Lanz & Michael Jones",
+      "title": "Solstice",
+      "format": "LP",
+      "year": "1985",
+      "label": "Narada",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Piano duets. Year from memory"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Malcolm Dalglish",
+      "title": "Jogging the Memory",
+      "format": "LP",
+      "year": "1985",
+      "label": "Windham Hill",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Solo hammer dulcimer. Year from memory"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "The Blues Brothers",
+      "title": "Briefcase Full of Blues",
+      "format": "LP",
+      "year": "1978",
+      "label": "Atlantic",
+      "catalog_number": "SD 19217",
+      "confidence": "High",
+      "notes": "Debut album, recorded live. Title not printed on front (identified by the handcuffed briefcase). Catalog # from memory; check the label"
+    }
+  ]
+}

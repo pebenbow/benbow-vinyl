@@ -1,0 +1,119 @@
+{
+  "photo": "IMG_5192",
+  "grid": "3x3",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "Mary Black",
+      "title": "Mary Black",
+      "format": "LP",
+      "year": "1983",
+      "label": "",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Irish singer; debut solo album. Year from memory; label not visible (Dara in Ireland)"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "The Mormon Tabernacle Choir & The Philadelphia Brass Ensemble",
+      "title": "Joy to the World",
+      "format": "LP",
+      "year": "",
+      "label": "Columbia Masterworks",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Christmas album. Richard P. Condie, conductor; Alexander Schreiner, organ. Late 1960s; catalog # not legible"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "Various Artists",
+      "title": "A Christmas Gift (Ronco Presents)",
+      "format": "LP",
+      "year": "",
+      "label": "Ronco",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Christmas album. TV-advertised compilation ('As seen on TV'); artists listed include Barbra Streisand, Tony Bennett, Johnny Mathis, Bing Crosby, Andy Williams and Nat King Cole. Bonus insert advertised on cover; check it's still inside. 1970s"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "The Philip Jones Brass Ensemble",
+      "title": "Christmas Brass",
+      "format": "LP",
+      "year": "",
+      "label": "London",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Christmas album. Digital recording (logo on cover); early 1980s. Catalog # not legible"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "The Philadelphia Brass Ensemble",
+      "title": "A Festival of Carols in Brass",
+      "format": "LP",
+      "year": "1967",
+      "label": "Columbia",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "Christmas album. Stereo; 25 carols. Catalog # not legible"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Nat King Cole",
+      "title": "The Christmas Song",
+      "format": "LP",
+      "year": "1963",
+      "label": "Capitol",
+      "catalog_number": "SW 1967",
+      "confidence": "High",
+      "notes": "Christmas album. Ralph Carmichael, conductor. Earlier issued as 'The Magic of Christmas'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "The Roger Wagner Chorale",
+      "title": "Great Choral Music of Christmas",
+      "format": "2-LP set",
+      "year": "",
+      "label": "",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Christmas album. Cover says '2 Records... 20 Selections'. Label and year not visible"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "The Mormon Tabernacle Choir",
+      "title": "White Christmas",
+      "format": "LP",
+      "year": "",
+      "label": "Columbia",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Christmas album. With the Columbia Symphony Orchestra, Jerold D. Ottley, director (so 1975 or later). Catalog # not legible"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Barbra Streisand",
+      "title": "A Christmas Album",
+      "format": "LP",
+      "year": "1967",
+      "label": "Columbia",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "Christmas album. Mono CL 2755 / stereo CS 9555: check which you have"
+    }
+  ]
+}

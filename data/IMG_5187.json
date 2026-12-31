@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5187",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "Peter, Paul and Mary",
+      "title": "Reunion",
+      "format": "LP",
+      "year": "1978",
+      "label": "Warner Bros.",
+      "catalog_number": "BSK 3231",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "Peter, Paul and Mary",
+      "title": "See What Tomorrow Brings",
+      "format": "LP",
+      "year": "1965",
+      "label": "Warner Bros.",
+      "catalog_number": "1615",
+      "confidence": "High",
+      "notes": "Catalog # 1615 visible on cover. Mono W / stereo WS: check which you have"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "Peter, Paul and Mary",
+      "title": "Album 1700",
+      "format": "LP",
+      "year": "1967",
+      "label": "Warner Bros.",
+      "catalog_number": "WS 1700",
+      "confidence": "High",
+      "notes": "Stereo; includes 'Leaving on a Jet Plane'"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "Peter, Paul and Mary",
+      "title": "Peter, Paul and Mary",
+      "format": "LP",
+      "year": "1962",
+      "label": "Warner Bros.",
+      "catalog_number": "W 1449",
+      "confidence": "High",
+      "notes": "Debut album; cover reads '1449 High Fidelity' (mono). Includes 'If I Had a Hammer' and 'Lemon Tree'"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "Linda Ronstadt",
+      "title": "Don't Cry Now",
+      "format": "LP",
+      "year": "1973",
+      "label": "Asylum",
+      "catalog_number": "SD 5064",
+      "confidence": "High",
+      "notes": "Identified by owner. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "Linda Ronstadt",
+      "title": "Prisoner in Disguise",
+      "format": "LP",
+      "year": "1975",
+      "label": "Asylum",
+      "catalog_number": "7E-1045",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Linda Ronstadt & The Nelson Riddle Orchestra",
+      "title": "What's New",
+      "format": "LP",
+      "year": "1983",
+      "label": "Asylum",
+      "catalog_number": "60260-1",
+      "confidence": "High",
+      "notes": "Standards album. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Linda Ronstadt",
+      "title": "Simple Dreams",
+      "format": "LP",
+      "year": "1977",
+      "label": "Asylum",
+      "catalog_number": "6E-104",
+      "confidence": "High",
+      "notes": "Includes 'Blue Bayou'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "Linda Ronstadt",
+      "title": "A Retrospective",
+      "format": "2-LP set",
+      "year": "1977",
+      "label": "Capitol",
+      "catalog_number": "SKBB-11629",
+      "confidence": "High",
+      "notes": "Compilation of her Capitol years. Catalog # visible on cover"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "Tom Rush",
+      "title": "Tom Rush",
+      "format": "LP",
+      "year": "1970",
+      "label": "Columbia",
+      "catalog_number": "CS 9972",
+      "confidence": "High",
+      "notes": "His 1970 Columbia album (not the 1965 Elektra album of the same name). Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Tom Rush",
+      "title": "Tom Rush",
+      "format": "LP",
+      "year": "1965",
+      "label": "Elektra",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "His 1965 Elektra album. Mono EKL-288 / stereo EKS-7288: check which you have"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Tom Rush",
+      "title": "Blues Songs Ballads",
+      "format": "LP",
+      "year": "1965",
+      "label": "Prestige",
+      "catalog_number": "PR 7374",
+      "confidence": "High",
+      "notes": "Catalog # visible on cover"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Dick Rosmini",
+      "title": "Adventures for 12-String, 6-String and Banjo",
+      "format": "LP",
+      "year": "1964",
+      "label": "Elektra",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Stereo. Catalog # partly legible (EKS-72xx); label and year inferred from it"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Lionel Richie",
+      "title": "Can't Slow Down",
+      "format": "LP",
+      "year": "1983",
+      "label": "Motown",
+      "catalog_number": "6059ML",
+      "confidence": "High",
+      "notes": "Includes 'All Night Long' and 'Hello'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "Jesse Colin Young & The Youngbloods",
+      "title": "Jesse Colin Young & The Youngbloods",
+      "format": "LP",
+      "year": "",
+      "label": "Mercury",
+      "catalog_number": "SR 61005",
+      "confidence": "Medium",
+      "notes": "Reissue of Jesse Colin Young's 1965 solo album 'Youngblood' (same catalog #, track list on cover), repackaged after the Youngbloods became famous. Catalog # visible on cover"
+    }
+  ]
+}

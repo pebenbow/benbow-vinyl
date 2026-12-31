@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5179",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "The Association",
+      "title": "And Then... Along Comes the Association",
+      "format": "LP",
+      "year": "1966",
+      "label": "Valiant",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "Debut album; includes 'Cherish' and 'Along Comes Mary'. Mono VLM-5002 / stereo VLS-25002: check which you have"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "The Association",
+      "title": "The Association",
+      "format": "LP",
+      "year": "1969",
+      "label": "Warner Bros.-Seven Arts",
+      "catalog_number": "WS 1800",
+      "confidence": "High",
+      "notes": "Stonehenge cover"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "The Association",
+      "title": "Insight Out",
+      "format": "LP",
+      "year": "1967",
+      "label": "Warner Bros.",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "Includes 'Windy' and 'Never My Love'. Mono W 1696 / stereo WS 1696; cover reads Stereo"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "Lana Cantrell",
+      "title": "And Then There Was Lana",
+      "format": "LP",
+      "year": "1967",
+      "label": "RCA Victor",
+      "catalog_number": "LPM-3755",
+      "confidence": "High",
+      "notes": "Mono; catalog # visible on cover"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "Lana Cantrell",
+      "title": "Another Shade of Lana",
+      "format": "LP",
+      "year": "1967",
+      "label": "RCA Victor",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Stereo (LSP-38xx); catalog # only partly legible, year inferred"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "Melanie",
+      "title": "Candles in the Rain",
+      "format": "LP",
+      "year": "1970",
+      "label": "Buddah",
+      "catalog_number": "BDS 5060",
+      "confidence": "High",
+      "notes": "Cover sticker: includes 'Lay Down (Candles in the Rain)' with the Edwin Hawkins Singers"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Paul Davis",
+      "title": "Cool Night",
+      "format": "LP",
+      "year": "1981",
+      "label": "Arista",
+      "catalog_number": "AL 9578",
+      "confidence": "Medium",
+      "notes": "Title script read from cover; catalog # from memory"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "The Rascals",
+      "title": "Freedom Suite",
+      "format": "2-LP set",
+      "year": "1969",
+      "label": "Atlantic",
+      "catalog_number": "SD 2-901",
+      "confidence": "High",
+      "notes": ""
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "The Rascals",
+      "title": "See",
+      "format": "LP",
+      "year": "1969",
+      "label": "Atlantic",
+      "catalog_number": "SD 8246",
+      "confidence": "High",
+      "notes": "Identified by owner. Cover art is Magritte's 'The Large Family'. Catalog # from memory"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "Firefall",
+      "title": "Firefall",
+      "format": "LP",
+      "year": "1976",
+      "label": "Atlantic",
+      "catalog_number": "SD 18174",
+      "confidence": "High",
+      "notes": "Debut album"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Carpenters",
+      "title": "Close to You",
+      "format": "LP",
+      "year": "1970",
+      "label": "A&M",
+      "catalog_number": "SP 4271",
+      "confidence": "High",
+      "notes": ""
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Dionne Warwick",
+      "title": "The Sensitive Sound of Dionne Warwick",
+      "format": "LP",
+      "year": "1965",
+      "label": "Scepter",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Title inferred from the three-pose cover; title text not visible in photo"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Jr. Walker & The All Stars",
+      "title": "Shotgun",
+      "format": "LP",
+      "year": "1965",
+      "label": "Soul",
+      "catalog_number": "S-701",
+      "confidence": "High",
+      "notes": ""
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Various Artists",
+      "title": "The Stax/Volt Revue Volume 2: Live in Paris",
+      "format": "LP",
+      "year": "1967",
+      "label": "Stax",
+      "catalog_number": "S 722",
+      "confidence": "High",
+      "notes": "Credits: Otis Redding, Carla Thomas, Sam & Dave, Eddie Floyd. Stereo; catalog # visible on cover"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "Marianne Faithfull",
+      "title": "Faithfull Forever...",
+      "format": "LP",
+      "year": "1966",
+      "label": "London",
+      "catalog_number": "LL 3482",
+      "confidence": "High",
+      "notes": "Mono; catalog # visible on cover"
+    }
+  ]
+}

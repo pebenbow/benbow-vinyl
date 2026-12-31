@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5181",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "Herbie Mann",
+      "title": "Glory of Love",
+      "format": "LP",
+      "year": "1967",
+      "label": "A&M / CTI",
+      "catalog_number": "SP 3003",
+      "confidence": "High",
+      "notes": "Produced by Creed Taylor"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "Jimmy McGriff",
+      "title": "The Great Jimmy McGriff",
+      "format": "LP",
+      "year": "",
+      "label": "Sunset",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Sunset was Liberty's budget label; late-1960s compilation. Year and catalog # not legible"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "Herbie Mann",
+      "title": "Mississippi Gambler",
+      "format": "LP",
+      "year": "1972",
+      "label": "Atlantic",
+      "catalog_number": "SD 1610",
+      "confidence": "Medium",
+      "notes": "Catalog # from memory"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Time Out",
+      "format": "LP",
+      "year": "1959",
+      "label": "Columbia",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "Includes 'Take Five' and 'Blue Rondo à la Turk'. Mono CL 1397 / stereo CS 8192: check which you have"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Dave Brubeck's Greatest Hits",
+      "format": "LP",
+      "year": "1966",
+      "label": "Columbia",
+      "catalog_number": "CS 9284",
+      "confidence": "High",
+      "notes": "Compilation"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Time In",
+      "format": "LP",
+      "year": "1966",
+      "label": "Columbia",
+      "catalog_number": "CS 9312",
+      "confidence": "High",
+      "notes": "Stereo"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Time Further Out",
+      "format": "LP",
+      "year": "1961",
+      "label": "Columbia",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "Subtitled 'Miró Reflections'. Mono CL 1690 / stereo CS 8490"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Flip Wilson",
+      "title": "Flipped Out",
+      "format": "LP",
+      "year": "",
+      "label": "Sunset",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Comedy. Budget-label issue, 'electronically re-recorded to simulate stereo'. Year and catalog # not legible"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "Flip Wilson",
+      "title": "Cowboys & Colored People",
+      "format": "LP",
+      "year": "1967",
+      "label": "Atlantic",
+      "catalog_number": "SD 8149",
+      "confidence": "High",
+      "notes": "Comedy, recorded live"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "Andre Kostelanetz & Ogden Nash",
+      "title": "Carnival of Marriage / Nutcracker Suite",
+      "format": "LP",
+      "year": "",
+      "label": "Columbia",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "'Carnival of Marriage' written and narrated by Ogden Nash, Theodore Lettvin piano; Tchaikovsky 'Nutcracker Suite' narrated by Peter Ustinov. 1960s; year not legible"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Herbie Mann",
+      "title": "Stone Flute",
+      "format": "LP",
+      "year": "1970",
+      "label": "Embryo",
+      "catalog_number": "SD 520",
+      "confidence": "High",
+      "notes": "Catalog # visible on cover"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Herbie Mann",
+      "title": "Push Push",
+      "format": "LP",
+      "year": "1971",
+      "label": "Embryo",
+      "catalog_number": "SD 532",
+      "confidence": "High",
+      "notes": "With Duane Allman"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Sergio Mendes & Brasil '77",
+      "title": "País Tropical",
+      "format": "LP",
+      "year": "1971",
+      "label": "A&M",
+      "catalog_number": "SP 4315",
+      "confidence": "High",
+      "notes": ""
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Sergio Mendes & Brasil '66",
+      "title": "Greatest Hits",
+      "format": "LP",
+      "year": "1970",
+      "label": "A&M",
+      "catalog_number": "SP 4252",
+      "confidence": "High",
+      "notes": "Compilation"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "Sergio Mendes & Brasil '66",
+      "title": "Crystal Illusions",
+      "format": "LP",
+      "year": "1969",
+      "label": "A&M",
+      "catalog_number": "SP 4197",
+      "confidence": "High",
+      "notes": "Catalog # visible on cover"
+    }
+  ]
+}

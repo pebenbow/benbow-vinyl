@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5188",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "Jesse Colin Young",
+      "title": "The Soul of a City Boy",
+      "format": "LP",
+      "year": "1964",
+      "label": "Capitol",
+      "catalog_number": "ST-2070",
+      "confidence": "High",
+      "notes": "Debut album. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "James Galway",
+      "title": "James Galway's Christmas Carol",
+      "format": "LP",
+      "year": "1986",
+      "label": "RCA Red Seal",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Christmas album. Year from memory"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "James Galway & The Chieftains",
+      "title": "In Ireland",
+      "format": "LP",
+      "year": "1987",
+      "label": "RCA Red Seal",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Year from memory"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "Jerry Jeff Walker",
+      "title": "Mr. Bojangles",
+      "format": "LP",
+      "year": "1968",
+      "label": "Atco",
+      "catalog_number": "SD 33-259",
+      "confidence": "High",
+      "notes": "Stereo; catalog # visible on cover"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "Paul Simon",
+      "title": "Paul Simon",
+      "format": "LP",
+      "year": "1972",
+      "label": "Columbia",
+      "catalog_number": "KC 30750",
+      "confidence": "High",
+      "notes": "Includes 'Mother and Child Reunion' and 'Me and Julio Down by the Schoolyard'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "Paul Simon",
+      "title": "There Goes Rhymin' Simon",
+      "format": "LP",
+      "year": "1973",
+      "label": "Columbia",
+      "catalog_number": "KC 32280",
+      "confidence": "High",
+      "notes": "Includes 'Kodachrome' and 'Loves Me Like a Rock'. Catalog # visible on cover"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Tom Rush",
+      "title": "Ladies Love Outlaws",
+      "format": "LP",
+      "year": "1974",
+      "label": "Columbia",
+      "catalog_number": "KC 33054",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Tom Rush",
+      "title": "Merrimack County",
+      "format": "LP",
+      "year": "1972",
+      "label": "Columbia",
+      "catalog_number": "KC 31306",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "Tom Rush",
+      "title": "The Circle Game",
+      "format": "LP",
+      "year": "1968",
+      "label": "Elektra",
+      "catalog_number": "EKS-74018",
+      "confidence": "High",
+      "notes": "Stereo. Songs by Joni Mitchell, James Taylor and Jackson Browne. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "Tom Rush",
+      "title": "Got a Mind to Ramble",
+      "format": "LP",
+      "year": "1964",
+      "label": "Prestige Folklore",
+      "catalog_number": "FL 14003",
+      "confidence": "High",
+      "notes": "Early album; catalog # visible on cover"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Tom Rush",
+      "title": "Wrong End of the Rainbow",
+      "format": "LP",
+      "year": "1970",
+      "label": "Columbia",
+      "catalog_number": "C 30402",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Original Broadway Cast",
+      "title": "Hair",
+      "format": "LP",
+      "year": "1968",
+      "label": "RCA Victor",
+      "catalog_number": "LSO-1150",
+      "confidence": "High",
+      "notes": "Stereo; Grammy sticker on cover. Catalog # visible on cover"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Jerry Read Smith & Tom Fellenbaum",
+      "title": "The Strayaway Child",
+      "format": "LP",
+      "year": "",
+      "label": "",
+      "catalog_number": "",
+      "confidence": "Low",
+      "notes": "SECOND COPY: also in IMG_5183 (row 2, col 2). Hammered dulcimer; label and year not visible"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Heartdance",
+      "title": "Heartdance",
+      "format": "LP",
+      "year": "",
+      "label": "",
+      "catalog_number": "",
+      "confidence": "Low",
+      "notes": "Credits: Jerry Read Smith, Tom Fellenbaum, Don Jackson. SECOND COPY: also in IMG_5183 (row 2, col 3). Hammered dulcimer group; label and year not visible"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "Lee Spears & Christopher Deane",
+      "title": "Confluence",
+      "format": "LP",
+      "year": "",
+      "label": "",
+      "catalog_number": "",
+      "confidence": "Low",
+      "notes": "Hammered dulcimer (pictured). Names read from the cover; label and year not visible"
+    }
+  ]
+}

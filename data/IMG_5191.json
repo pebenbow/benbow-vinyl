@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5191",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "The Mormon Tabernacle Choir",
+      "title": "The Holly and the Ivy: Christmas Carols",
+      "format": "LP",
+      "year": "",
+      "label": "Columbia Masterworks",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Christmas album. Richard P. Condie, director. Stereo; 1960s. Catalog # printed top left but not legible"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "Bob McNally",
+      "title": "Handmade Christmas Music",
+      "format": "LP",
+      "year": "",
+      "label": "",
+      "catalog_number": "",
+      "confidence": "Low",
+      "notes": "Christmas album. 'Traditional Carols on Handmade Instruments, Built and Played by Bob McNally' (dulcimer, guitar). Label and year not visible"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "Johnny Mathis",
+      "title": "Give Me Your Love for Christmas",
+      "format": "LP",
+      "year": "1969",
+      "label": "Columbia",
+      "catalog_number": "CS 9923",
+      "confidence": "High",
+      "notes": "Christmas album. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "Madeline MacNeil",
+      "title": "The Holly and the Ivy: Christmas Music for Hammer Dulcimer and Voice",
+      "format": "LP",
+      "year": "",
+      "label": "",
+      "catalog_number": "",
+      "confidence": "Low",
+      "notes": "Christmas album. Catalog # in top corner not legible; label and year not visible"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "The Boston Camerata",
+      "title": "Sing We Noel: Christmas Music from England & Early America",
+      "format": "LP",
+      "year": "1978",
+      "label": "Nonesuch",
+      "catalog_number": "H-71354",
+      "confidence": "Medium",
+      "notes": "Credits: Joel Cohen, director. Christmas album. Nonesuch logo on cover. Year and catalog # from memory"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "The Living Strings",
+      "title": "The Spirit of Christmas",
+      "format": "LP",
+      "year": "",
+      "label": "RCA Camden",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Christmas album. Budget label; 1960s. Catalog # not legible"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Norman Blake",
+      "title": "Nashville Blues",
+      "format": "LP",
+      "year": "1984",
+      "label": "Rounder",
+      "catalog_number": "0188",
+      "confidence": "Medium",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Battlefield Band",
+      "title": "On the Rise",
+      "format": "LP",
+      "year": "1986",
+      "label": "Temple",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Scottish folk band. 'Scotland like you've never heard it!' on cover. Year from memory"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "Original Broadway Cast",
+      "title": "Mame",
+      "format": "LP",
+      "year": "1966",
+      "label": "Columbia",
+      "catalog_number": "KOS 3000",
+      "confidence": "High",
+      "notes": "Credits: Angela Lansbury. Stereo. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "Alison Kinnaird & Battlefield Band",
+      "title": "Music in Trust",
+      "format": "LP",
+      "year": "1986",
+      "label": "Temple",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Music linked with National Trust for Scotland properties (fiddle, pipes, harp, concertina). Year from memory"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Original Soundtrack",
+      "title": "West Side Story",
+      "format": "LP",
+      "year": "1961",
+      "label": "Columbia",
+      "catalog_number": "OS 2070",
+      "confidence": "High",
+      "notes": "Stereo. Natalie Wood, Rita Moreno; music by Leonard Bernstein. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Original Soundtrack",
+      "title": "The Sound of Music",
+      "format": "LP",
+      "year": "1965",
+      "label": "RCA Victor",
+      "catalog_number": "LOCD-2005",
+      "confidence": "High",
+      "notes": "Credits: Julie Andrews, Christopher Plummer. Mono (stereo is LSOD-2005); catalog # visible on cover. Gatefold"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Original Soundtrack",
+      "title": "Romeo & Juliet",
+      "format": "LP",
+      "year": "1968",
+      "label": "Capitol",
+      "catalog_number": "ST-2993",
+      "confidence": "High",
+      "notes": "Franco Zeffirelli film; dialogue highlights with Nino Rota's score. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "The Mormon Tabernacle Choir",
+      "title": "It's Christmas!",
+      "format": "LP",
+      "year": "",
+      "label": "Columbia",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Christmas album. Year and catalog # not visible"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "Norman Blake",
+      "title": "Whiskey Before Breakfast",
+      "format": "LP",
+      "year": "1976",
+      "label": "Rounder",
+      "catalog_number": "0063",
+      "confidence": "High",
+      "notes": "'Rounder Records 0063' printed on cover"
+    }
+  ]
+}

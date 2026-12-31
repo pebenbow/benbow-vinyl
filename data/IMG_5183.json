@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5183",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "Sergio Mendes & Brasil '66",
+      "title": "Ye-Me-Lê",
+      "format": "LP",
+      "year": "1969",
+      "label": "A&M",
+      "catalog_number": "SP 4236",
+      "confidence": "High",
+      "notes": "Catalog # visible on cover"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "Judy Collins",
+      "title": "Colors of the Day: The Best of Judy Collins",
+      "format": "LP",
+      "year": "1972",
+      "label": "Elektra",
+      "catalog_number": "EKS-75030",
+      "confidence": "High",
+      "notes": "Compilation. Catalog # from memory. A second copy is in IMG_5190 (row 2, col 5)"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "The Mamas & the Papas",
+      "title": "Farewell to the First Golden Era",
+      "format": "LP",
+      "year": "1967",
+      "label": "Dunhill",
+      "catalog_number": "DS-50025",
+      "confidence": "High",
+      "notes": "Compilation, stereo. Catalog # from memory"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "The Grenadiers",
+      "title": "The Grenadiers in Concert",
+      "format": "LP",
+      "year": "",
+      "label": "",
+      "catalog_number": "",
+      "confidence": "Low",
+      "notes": "Probably a private or local pressing (band or drum corps). Label and year not visible: check the back cover"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "National Air and Space Museum",
+      "title": "Air & Space #4",
+      "format": "LaserDisc",
+      "year": "",
+      "label": "Voyager",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "12-inch videodisc of archive photos, not vinyl. Confirmed by owner. Cover reads 'National Air and Space Museum Archives' and 'Voyager'. Year not legible"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "National Air and Space Museum",
+      "title": "Air & Space #3",
+      "format": "LaserDisc",
+      "year": "",
+      "label": "Voyager",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "12-inch videodisc of archive photos, not vinyl. Confirmed by owner. Cover reads 'National Air and Space Museum Archives' and 'Voyager'. Year not legible"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Jerry Read Smith & Tom Fellenbaum",
+      "title": "The Strayaway Child",
+      "format": "LP",
+      "year": "",
+      "label": "",
+      "catalog_number": "",
+      "confidence": "Low",
+      "notes": "Hammered dulcimer. Likely an independent 1980s release; label and year not visible. A second copy is in IMG_5188 (row 3, col 3)"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Heartdance",
+      "title": "Heartdance",
+      "format": "LP",
+      "year": "",
+      "label": "",
+      "catalog_number": "",
+      "confidence": "Low",
+      "notes": "Credits: Jerry Read Smith, Tom Fellenbaum, Don Jackson. Hammered dulcimer group. Label and year not visible. A second copy is in IMG_5188 (row 3, col 4)"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "Michael Jones",
+      "title": "Seascapes",
+      "format": "LP",
+      "year": "1984",
+      "label": "Narada",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Piano solos. Narada's first release; year from memory"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "David Arkenstone",
+      "title": "Valley in the Clouds",
+      "format": "LP",
+      "year": "1987",
+      "label": "Narada",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Debut album (Narada Mystique). Year from memory"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Spencer Brewer",
+      "title": "Portraits",
+      "format": "LP",
+      "year": "",
+      "label": "Narada",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "New age. Mid-1980s; year not determined"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Magical Strings",
+      "title": "Above the Tower",
+      "format": "LP",
+      "year": "",
+      "label": "Flying Heart",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Celtic harp and hammered dulcimer. 1980s; year not determined"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Magical Strings",
+      "title": "Spring Tide",
+      "format": "LP",
+      "year": "",
+      "label": "Flying Heart",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Credits: Philip & Pam Boulding. Catalog # printed under the logo but not legible. Year not determined"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Jack Nicholson & Bobby McFerrin",
+      "title": "The Elephant's Child",
+      "format": "LP",
+      "year": "1987",
+      "label": "Windham Hill",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "Rudyard Kipling story narrated by Jack Nicholson, music by Bobby McFerrin. 'Recordings for Children from Windham Hill'"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "William Ellwood",
+      "title": "Renaissance",
+      "format": "LP",
+      "year": "",
+      "label": "Narada",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "New age guitar. Mid-1980s; year not determined"
+    }
+  ]
+}

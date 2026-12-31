@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5180",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "The Pointer Sisters",
+      "title": "Break Out",
+      "format": "LP",
+      "year": "1983",
+      "label": "Planet",
+      "catalog_number": "BXL1-4705",
+      "confidence": "High",
+      "notes": "Includes 'Jump (For My Love)' and 'Automatic'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "Patti LaBelle",
+      "title": "Winner in You",
+      "format": "LP",
+      "year": "1986",
+      "label": "MCA",
+      "catalog_number": "MCA-5737",
+      "confidence": "High",
+      "notes": "Includes 'On My Own'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "Tina Turner",
+      "title": "Private Dancer",
+      "format": "LP",
+      "year": "1984",
+      "label": "Capitol",
+      "catalog_number": "ST-12330",
+      "confidence": "High",
+      "notes": "Includes 'What's Love Got to Do with It'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "Sergio Mendes & Brasil '66",
+      "title": "Equinox",
+      "format": "LP",
+      "year": "1967",
+      "label": "A&M",
+      "catalog_number": "SP 4122",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "Sergio Mendes & Brasil '66",
+      "title": "Stillness",
+      "format": "LP",
+      "year": "1970",
+      "label": "A&M",
+      "catalog_number": "SP 4284",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "Boots Randolph",
+      "title": "Boots with Strings",
+      "format": "LP",
+      "year": "1967",
+      "label": "Monument",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Saxophone; features 'The Shadow of Your Smile'. Stereo. Year from memory"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "The Ramsey Lewis Trio",
+      "title": "The In Crowd",
+      "format": "LP",
+      "year": "1965",
+      "label": "Cadet",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "Recorded live at the Bohemian Caverns, Washington D.C. First issued on Argo (LP 757); this cover has the Cadet logo, so it's a later pressing"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Johnny Mathis",
+      "title": "Johnny's Greatest Hits",
+      "format": "LP",
+      "year": "1958",
+      "label": "Columbia",
+      "catalog_number": "CL 1133",
+      "confidence": "High",
+      "notes": "Mono. One of the longest-charting albums ever. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "The Chambers Brothers",
+      "title": "The Time Has Come",
+      "format": "LP",
+      "year": "1967",
+      "label": "Columbia",
+      "catalog_number": "CS 9522",
+      "confidence": "High",
+      "notes": "Includes 'Time Has Come Today'. Stereo. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "The Chambers Brothers",
+      "title": "Shout!",
+      "format": "LP",
+      "year": "1968",
+      "label": "Vault",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Earlier live recordings released after their Columbia success. Label from memory"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "The Chambers Brothers",
+      "title": "A New Time - A New Day",
+      "format": "LP",
+      "year": "1968",
+      "label": "Columbia",
+      "catalog_number": "CS 9671",
+      "confidence": "High",
+      "notes": "Stereo. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "The Grass Roots",
+      "title": "Their 16 Greatest Hits",
+      "format": "LP",
+      "year": "1971",
+      "label": "Dunhill",
+      "catalog_number": "DSX-50107",
+      "confidence": "High",
+      "notes": "Compilation. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "The Lettermen",
+      "title": "A Song for Young Love",
+      "format": "LP",
+      "year": "1962",
+      "label": "Capitol",
+      "catalog_number": "",
+      "confidence": "High",
+      "notes": "Debut album. Mono T 1669 / stereo ST 1669: check which you have"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "The Lettermen",
+      "title": "A New Song for Young Love",
+      "format": "LP",
+      "year": "1966",
+      "label": "Capitol",
+      "catalog_number": "ST 2496",
+      "confidence": "Medium",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "The Lettermen",
+      "title": "Goin' Out of My Head",
+      "format": "LP",
+      "year": "1968",
+      "label": "Capitol",
+      "catalog_number": "ST-2865",
+      "confidence": "High",
+      "notes": "Stereo. Catalog # from memory; check the label"
+    }
+  ]
+}

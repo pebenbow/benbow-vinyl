@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5185",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "John Denver & The Muppets",
+      "title": "Rocky Mountain Holiday",
+      "format": "LP",
+      "year": "1983",
+      "label": "RCA",
+      "catalog_number": "AFL1-4721",
+      "confidence": "High",
+      "notes": "TV special soundtrack. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "John Denver",
+      "title": "Rocky Mountain Christmas",
+      "format": "LP",
+      "year": "1975",
+      "label": "RCA Victor",
+      "catalog_number": "APL1-1201",
+      "confidence": "High",
+      "notes": "Christmas album. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "Original Soundtrack",
+      "title": "A Man for All Seasons",
+      "format": "LP",
+      "year": "1967",
+      "label": "RCA Victor Red Seal",
+      "catalog_number": "VDM-116",
+      "confidence": "High",
+      "notes": "Credits: Georges Delerue. Film soundtrack with dialogue (Paul Scofield, Orson Welles). Catalog # visible on cover; VDM-series sets can be 2 LPs, so check. Handwritten name at top right of cover"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "Si Kahn",
+      "title": "New Wood",
+      "format": "LP",
+      "year": "1975",
+      "label": "June Appal",
+      "catalog_number": "JA 002",
+      "confidence": "High",
+      "notes": "Appalachian label from Whitesburg, Kentucky; 'June Appal Recording 002' printed on cover. Year from memory"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "Si Kahn",
+      "title": "Doing My Job",
+      "format": "LP",
+      "year": "1978",
+      "label": "Flying Fish",
+      "catalog_number": "",
+      "confidence": "Medium",
+      "notes": "Year from memory; catalog # not visible"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "Glenn Miller",
+      "title": "A Memorial 1944-1969",
+      "format": "2-LP set",
+      "year": "1969",
+      "label": "RCA Victor",
+      "catalog_number": "VPM-6019",
+      "confidence": "High",
+      "notes": "Compilation, mono. Catalog # visible on cover"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Elton John",
+      "title": "Greatest Hits",
+      "format": "LP",
+      "year": "1974",
+      "label": "MCA",
+      "catalog_number": "MCA-2128",
+      "confidence": "High",
+      "notes": "Compilation; 'specially priced' sticker on cover. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Elton John",
+      "title": "Elton John's Greatest Hits Volume II",
+      "format": "LP",
+      "year": "1977",
+      "label": "MCA",
+      "catalog_number": "MCA-3027",
+      "confidence": "High",
+      "notes": "Compilation. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "Gordon Lightfoot",
+      "title": "If You Could Read My Mind",
+      "format": "LP",
+      "year": "1970",
+      "label": "Reprise",
+      "catalog_number": "RS 6392",
+      "confidence": "High",
+      "notes": "Originally titled 'Sit Down Young Stranger', retitled after the hit single. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "Gordon Lightfoot",
+      "title": "The Way I Feel",
+      "format": "LP",
+      "year": "1967",
+      "label": "United Artists",
+      "catalog_number": "UAS 6587",
+      "confidence": "High",
+      "notes": "Stereo. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Gordon Lightfoot",
+      "title": "Lightfoot!",
+      "format": "LP",
+      "year": "1966",
+      "label": "United Artists",
+      "catalog_number": "UAS 6487",
+      "confidence": "High",
+      "notes": "Debut album, stereo. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Ladysmith Black Mambazo",
+      "title": "Shaka Zulu",
+      "format": "LP",
+      "year": "1987",
+      "label": "Warner Bros.",
+      "catalog_number": "25582-1",
+      "confidence": "High",
+      "notes": "Produced by Paul Simon. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Anne Murray",
+      "title": "Heart Over Mind",
+      "format": "LP",
+      "year": "1984",
+      "label": "Capitol",
+      "catalog_number": "ST-12363",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Joni Mitchell",
+      "title": "Clouds",
+      "format": "LP",
+      "year": "1969",
+      "label": "Reprise",
+      "catalog_number": "RS 6341",
+      "confidence": "High",
+      "notes": "Includes 'Both Sides, Now'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "Gordon Lightfoot",
+      "title": "Summer Side of Life",
+      "format": "LP",
+      "year": "1971",
+      "label": "Reprise",
+      "catalog_number": "MS 2037",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    }
+  ]
+}

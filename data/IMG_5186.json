@@ -1,0 +1,190 @@
+{
+  "photo": "IMG_5186",
+  "model": "Identified by hand in a Claude Code chat (Pro plan), not via the API",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "albums": [
+    {
+      "grid_row": 1,
+      "grid_col": 1,
+      "artist": "John McCutcheon",
+      "title": "Winter Solstice",
+      "format": "LP",
+      "year": "1984",
+      "label": "Rounder",
+      "catalog_number": "0192",
+      "confidence": "Medium",
+      "notes": "Hammered dulcimer, holiday album. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 2,
+      "artist": "John McCutcheon",
+      "title": "Step by Step",
+      "format": "LP",
+      "year": "1986",
+      "label": "Rounder",
+      "catalog_number": "0216",
+      "confidence": "Medium",
+      "notes": "Hammer dulcimer duets, trios and quartets. APPEARS AUTOGRAPHED: signature on front cover, which may add value. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 3,
+      "artist": "Steve Martin",
+      "title": "Comedy Is Not Pretty!",
+      "format": "LP",
+      "year": "1979",
+      "label": "Warner Bros.",
+      "catalog_number": "HS 3392",
+      "confidence": "High",
+      "notes": "Comedy. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 4,
+      "artist": "Steve Martin",
+      "title": "Let's Get Small",
+      "format": "LP",
+      "year": "1977",
+      "label": "Warner Bros.",
+      "catalog_number": "BSK 3090",
+      "confidence": "High",
+      "notes": "Comedy, debut album; Grammy winner. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 1,
+      "grid_col": 5,
+      "artist": "Juice Newton",
+      "title": "Quiet Lies",
+      "format": "LP",
+      "year": "1982",
+      "label": "Capitol",
+      "catalog_number": "ST-12210",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 1,
+      "artist": "Juice Newton",
+      "title": "Juice",
+      "format": "LP",
+      "year": "1981",
+      "label": "Capitol",
+      "catalog_number": "ST-12136",
+      "confidence": "High",
+      "notes": "Includes 'Angel of the Morning' and 'Queen of Hearts'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 2,
+      "artist": "Willie Nelson",
+      "title": "Pretty Paper",
+      "format": "LP",
+      "year": "1979",
+      "label": "Columbia",
+      "catalog_number": "JC 36189",
+      "confidence": "High",
+      "notes": "Christmas album. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 3,
+      "artist": "Anne Murray",
+      "title": "Let's Keep It That Way",
+      "format": "LP",
+      "year": "1978",
+      "label": "Capitol",
+      "catalog_number": "ST-11743",
+      "confidence": "High",
+      "notes": "Includes 'You Needed Me'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 4,
+      "artist": "Anne Murray",
+      "title": "New Kind of Feeling",
+      "format": "LP",
+      "year": "1979",
+      "label": "Capitol",
+      "catalog_number": "SW-11849",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 2,
+      "grid_col": 5,
+      "artist": "Anne Murray",
+      "title": "Somebody's Waiting",
+      "format": "LP",
+      "year": "1980",
+      "label": "Capitol",
+      "catalog_number": "SOO-12064",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 1,
+      "artist": "Anne Murray",
+      "title": "A Little Good News",
+      "format": "LP",
+      "year": "1983",
+      "label": "Capitol",
+      "catalog_number": "ST-12301",
+      "confidence": "High",
+      "notes": "Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 2,
+      "artist": "Peter, Paul and Mary",
+      "title": "Moving",
+      "format": "LP",
+      "year": "1963",
+      "label": "Warner Bros.",
+      "catalog_number": "WS 1473",
+      "confidence": "High",
+      "notes": "Stereo; includes 'Puff the Magic Dragon'. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 3,
+      "artist": "Peter, Paul and Mary",
+      "title": "In the Wind",
+      "format": "LP",
+      "year": "1963",
+      "label": "Warner Bros.",
+      "catalog_number": "1507",
+      "confidence": "High",
+      "notes": "Catalog # 1507 visible on cover. Mono W / stereo WS: check which you have"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 4,
+      "artist": "Peter, Paul and Mary",
+      "title": "In Concert",
+      "format": "2-LP set",
+      "year": "1964",
+      "label": "Warner Bros.",
+      "catalog_number": "2W 1555",
+      "confidence": "High",
+      "notes": "Live. Catalog # from memory; check the label"
+    },
+    {
+      "grid_row": 3,
+      "grid_col": 5,
+      "artist": "Peter, Paul and Mary",
+      "title": "A Song Will Rise",
+      "format": "LP",
+      "year": "1965",
+      "label": "Warner Bros.",
+      "catalog_number": "WS 1589",
+      "confidence": "High",
+      "notes": "Stereo; catalog # 1589 visible on cover"
+    }
+  ]
+}
