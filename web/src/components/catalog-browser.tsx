@@ -217,7 +217,8 @@ function AlbumTable({ albums, sort, onSort }: { albums: Album[]; sort: SortKey; 
         </thead>
         <tbody className="divide-y divide-border">
           {albums.map((a) => (
-            <tr key={a.id} className="hover:bg-border/30">
+            // The title link stretches over the whole row (after:inset-0), so any cell opens the album.
+            <tr key={a.id} className="group relative cursor-pointer hover:bg-border/30">
               <td className="px-3 py-1.5">
                 <div className="relative size-10 overflow-hidden rounded-sm bg-border">
                   <Image src={asset(a.cover)} alt="" fill sizes="40px" className="object-cover" />
@@ -234,7 +235,10 @@ function AlbumTable({ albums, sort, onSort }: { albums: Album[]; sort: SortKey; 
                 )}
               </td>
               <td className="px-3 py-2">
-                <Link href={`/albums/${a.id}`} className="font-medium hover:text-accent hover:underline">
+                <Link
+                  href={`/albums/${a.id}`}
+                  className="font-medium after:absolute after:inset-0 group-hover:text-accent group-hover:underline"
+                >
                   {a.title}
                 </Link>
               </td>
